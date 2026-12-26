@@ -3,7 +3,7 @@
 <title>Orbit: privacy policy</title><link rel="stylesheet" href="../style.css"></head>
 <body><main>
 <h1>Privacy policy</h1>
-<p class="lead">Orbit works out everything on your iPhone or iPad. It has no account and no server, and it never sends your Health data to us. Effective December 26, 2026.</p>
+<p class="lead">Orbit works out everything on your iPhone or iPad. Your Apple Health data never leaves your device. If you choose to connect Garmin, a small Orbit server passes your Garmin data to your device, as described below. Effective December 26, 2026.</p>
 
 <h2>What Orbit reads</h2>
 <p>With your permission, Orbit reads these from Apple Health:</p>
@@ -26,17 +26,41 @@
 
 <h2>What Orbit does not do</h2>
 <ul>
-<li>Orbit does not send your data to us, and it has no account.</li>
+<li>Orbit does not send your Apple Health data to us, and it has no account.</li>
 <li>Orbit does not collect analytics, use advertising, or track you across apps or websites.</li>
 <li>Orbit does not sell your data or give it to anyone.</li>
+<li>Orbit does not use your data to train artificial intelligence or machine learning models.</li>
 <li>Orbit does not write anything to Apple Health.</li>
 </ul>
 
 <h2>When you share a report</h2>
 <p>You can choose to share an image of your day. It shows your name if you entered one, the date, your readiness score and its signals (such as HRV, resting heart rate and sleep), and your distance this week. It goes only where you send it.</p>
 
-<h2>Optional direct connections (coming later)</h2>
-<p>A future version may let you connect a wearable service directly, for example a ring or watch account, in addition to Apple Health. This will be optional and off unless you turn it on. If you do, Orbit will store on its server only what that feature needs: the health and fitness data the service shares with Orbit, and an account ID that links your Orbit app to that connection. This data is used only to show it in Orbit. It is never sold, never used for advertising, and never used to track you. You can disconnect at any time, and you can ask for this data to be deleted by emailing the address below.</p>
+<h2>Garmin Connect (optional, coming in a future update)</h2>
+<p>You can choose to connect your Garmin Connect&trade; account in Profile &gt; Your devices. This is off unless you turn it on.</p>
+<p><strong>Signing in.</strong> You sign in on Garmin's own page, and Garmin asks you which data to share. Orbit never sees your Garmin password.</p>
+<p><strong>What Orbit reads from Garmin</strong>, if you allow it:</p>
+<ul>
+<li>Daily summaries: steps, resting heart rate and average stress level</li>
+<li>Sleep: time asleep and time in deep, light and REM sleep, and time awake</li>
+<li>Heart rate variability (HRV) overnight</li>
+<li>Body Battery&trade; energy levels</li>
+<li>Activities: type, start time, duration, distance, average heart rate, calories, device model, and whether the activity has GPS. Orbit does not read or keep your GPS routes from Garmin.</li>
+</ul>
+<p><strong>What Orbit's server keeps.</strong> To keep your connection working, Orbit's server stores the access key Garmin gives it for your account, encrypted (AES-256). It is filed under a code made from a random key on your device, not under your name or email; Orbit never asks for those. Your Garmin user ID is kept only inside that encrypted record and as a one-way code, so that Orbit can act when you disconnect in Garmin Connect.</p>
+<p><strong>Your Garmin data.</strong> The server passes your Garmin data straight to your device and does not keep it. When Garmin sends new data while your device is offline, the server holds it encrypted until your device next syncs, then deletes it. Anything not collected is deleted after 7 days at most. On your device, Orbit keeps the last 120 days of synced Garmin data, protected by your device's encryption, to show your trends.</p>
+<p><strong>How Orbit uses it.</strong> Only to show your data and work out your readiness score, trends and training plan in the app. Screens that show Garmin data say so ("Garmin" and your device model).</p>
+<p><strong>Disconnecting.</strong> Tap Disconnect in Profile &gt; Your devices. Orbit tells Garmin to end the connection, deletes the access key and any pending data from its server, and deletes the Garmin data on your device. If you remove Orbit in Garmin Connect instead, Garmin tells Orbit and the server deletes everything it holds for you within minutes.</p>
+
+<h2>Service providers</h2>
+<p>The Garmin connection runs on Vercel (the server) and Supabase (the database for encrypted access keys and pending data), in the United States. Like any web host, they may record when requests arrive and the IP address they come from, for a short time, for security and to keep the service running. Orbit's server does not log your access keys or your health data.</p>
+
+<h2>Deleting your data</h2>
+<ul>
+<li>Apple Health data is never sent to us. Delete the app to delete what Orbit saved on your device.</li>
+<li>Garmin: tap Disconnect, or remove Orbit in Garmin Connect, and Orbit's server deletes everything it holds for you.</li>
+<li>You can also email the address below to ask us to delete any data we hold. We will do it and confirm within 72 hours.</li>
+</ul>
 
 <h2>Data stored on your device</h2>
 <p>Orbit saves these on your device: your name, profile photo, goal race, background, units and chosen data sources; your shoes, and the start times of runs you moved to another pair; and a small summary for its widgets, which includes your latest readiness score and signals. Deleting the app deletes this data from your device. If you back up your device, for example with iCloud, the backup can include it.</p>
@@ -50,5 +74,7 @@
 <h2>Contact</h2>
 <p>Questions about privacy: <a href="mailto:gavin78909@gmail.com">gavin78909@gmail.com</a>.</p>
 
-<footer><a href="../">Orbit support</a></footer>
+<p class="small">Garmin, Garmin Connect and Body Battery are trademarks of Garmin Ltd. or its subsidiaries. Orbit is an independent app and is not made, sponsored or endorsed by Garmin.</p>
+
+<footer><a href="../">Orbit support</a> · <a href="../terms/">Terms of use</a></footer>
 </main></body></html>
